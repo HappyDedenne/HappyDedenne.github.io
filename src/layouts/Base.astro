@@ -63,6 +63,7 @@ const other: Lang = lang === 'en' ? 'ja' : 'en';
     <meta property="og:locale" content={lang === 'ja' ? 'ja_JP' : 'en_US'} />
     <meta name="twitter:card" content="summary" />
     <meta name="generator" content={Astro.generator} />
+    {SITE.googleSiteVerification && <meta name="google-site-verification" content={SITE.googleSiteVerification} />}
     <slot name="head" />
     <script is:inline>
       try {

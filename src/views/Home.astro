@@ -16,10 +16,29 @@ const facts = (await getCollection('about')).sort(byOrder);
 const bio = await getEntry('profile', lang);
 const Bio = bio?.body?.trim() ? (await render(bio)).Content : null;
 const links = LINKS.filter((l) => l.href);
+
+// 検索エンジン向けの人物情報（名前で検索されたときに本人のサイトだと分かりやすくする）
+const personLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: t(SITE.name, lang),
+  alternateName: ['Hiroto Tagata', '田形寛斗', '田形 寛斗', 'たがた ひろと'].filter((n) => n !== t(SITE.name, lang)),
+  url: new URL(lang === 'ja' ? '/ja/' : '/', Astro.site).href,
+  image: SITE.photo ? new URL(SITE.photo, Astro.site).href : undefined,
+  jobTitle: t(SITE.role, lang),
+  affiliation: {
+    '@type': 'CollegeOrUniversity',
+    name: lang === 'ja' ? '京都大学' : 'Kyoto University',
+    url: 'https://www.kyoto-u.ac.jp/',
+  },
+  knowsAbout: ['Integrated circuit design', 'SRAM', 'Computing-in-Memory', 'LLM-based IC layout generation'],
+  sameAs: links.filter((l) => l.href.startsWith('http')).map((l) => l.href),
+};
 const initials = 'HT';
 ---
 
 <Base lang={lang}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(personLd)} />
   <Window title={u('home.about')} status={t(SITE.affiliation, lang)} statusRight={u('home.location')}>
     <div class="hero">
       <div class="photo" class:list={{ placeholder: !SITE.photo }}>

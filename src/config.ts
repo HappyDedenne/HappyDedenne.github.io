@@ -21,6 +21,8 @@ export const SITE = {
   cvPdf: '',
   // 論文リストで太字にする自分の名前の表記
   me: ['H. Tagata', 'Hiroto Tagata', '田形寛斗', '田形 寛斗'],
+  // Google Search Console の「HTML タグ」で出てくる content="..." の中身を貼る。空なら何も出さない。
+  googleSiteVerification: 'xkofwMoNwTohCnRS0FutfCLPcGOoTHZ8IHjVgYeug9I',
 };
 
 // 空文字のリンクは表示されません。並び順がそのままボタンの順になります（プロフィールと経歴ページに表示）。
