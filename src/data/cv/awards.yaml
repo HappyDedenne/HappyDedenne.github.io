@@ -1,6 +1,15 @@
 # 受賞歴（研究業績ページに表示）。date: "YYYY.MM" / work: 受賞対象（任意） / url: 公式発表などのリンク（任意）
 # 新しい順に書く。{ en: ..., ja: ... } で英語・日本語を書き分けます。
 
+- date: "2026.12"
+  title: { en: Outstanding Poster Award, ja: 優秀ポスター賞 }
+  org:
+    en: Design Gaia 2026 (Design Gaia Poster Award Committee)
+    ja: デザインガイア2026（デザインガイア・ポスター賞推薦実行委員会）
+  work:
+    en: Custom layout generation for SkyWater 130nm by a general-purpose LLM agent with a verification loop
+    ja: 「検証ループに基づく汎用LLMエージェントによるSkywater 130nmカスタムレイアウト生成」
+
 - date: "2026.04"
   title: { en: "Excellence Award, the 45th Showa Ikeda Award", ja: 第45回 昭和池田賞 優秀賞 }
   org: { en: Showa Ikeda Memorial Foundation, ja: 公益財団法人 昭和池田記念財団 }

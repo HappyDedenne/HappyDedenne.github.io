@@ -26,7 +26,7 @@
   category: internship
   org: { en: TSMC Japan Design Center, ja: TSMC ジャパンデザインセンター }
   title: { en: Summer Internship (16 days), ja: 夏季インターンシップ（16日間） }
-  place: { en: "Yokohama, Japan", ja: 横浜 }
+  place: { en: "Minato Mirai, Yokohama, Japan", ja: 横浜・みなとみらい }
 
 - period: "2020.08"
   category: internship
@@ -35,12 +35,7 @@
   place: { en: "Aichi, Japan", ja: 愛知 }
 
 # ---- Employment (part-time / RA / research fellow) -------------------------
-- period: "2025 – 2026"
-  category: employment
-  kind: ra
-  org: { en: "Niitsu Laboratory, Kyoto University", ja: 京都大学 新津研究室 }
-  title: { en: Research Assistant, ja: リサーチアシスタント }
-
+# 並び順: 終わりが新しい順、同じなら長い順（書いた順に表示）。note は内容（任意）
 - period: "2024.04 – 2027.03"
   category: employment
   kind: fellow
@@ -49,7 +44,21 @@
     ja: 京都大学大学院教育支援機構 次世代AIプログラム（AI BOOST）
   title: { en: Research Fellow, ja: 奨励研究員 }
 
-- period: "2024 – 2027"
+- period: "2026 – 2027"
+  category: employment
+  kind: ra
+  org: { en: "Awano Laboratory, Nagoya University", ja: 名古屋大学 粟野研究室 }
+  title: { en: Research Assistant, ja: リサーチアシスタント }
+  note: { en: LLM-based custom IC layout generation, ja: LLM によるカスタム IC レイアウト自動生成 }
+
+- period: "2025 – 2026"
+  category: employment
+  kind: ra
+  org: { en: "Niitsu Laboratory, Kyoto University", ja: 京都大学 新津研究室 }
+  title: { en: Research Assistant, ja: リサーチアシスタント }
+  note: { en: Non-volatile SRAM using SOT-MRAM, ja: SOT-MRAM を用いた不揮発 SRAM }
+
+- period: "2024 – 2026"
   category: employment
   kind: ra
   org: { en: "Sato Laboratory, Kyoto University", ja: 京都大学 佐藤研究室 }

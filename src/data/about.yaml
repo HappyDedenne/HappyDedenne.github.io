@@ -1,0 +1,53 @@
+# トップページ「プロフィール」の項目一覧。書いた順に表示されます。
+# label が項目名、value が中身。英語と日本語で分けるときは { en: ..., ja: ... }。
+# 作品名などに「,」や「:」を含むときは、値全体を " " で囲みます。
+
+- label: { en: Affiliation, ja: 所属 }
+  value:
+    en: Third-year Ph.D. student, Graduate School of Informatics, Kyoto University
+    ja: 京都大学情報学研究科 博士後期課程3年
+
+- label: { en: Field, ja: 専門 }
+  value:
+    en: Integrated circuit design (SRAM, computing-in-memory, etc.)
+    ja: 集積回路設計（SRAM、CIMなど）
+
+- label: { en: Hometown, ja: 出身 }
+  value:
+    en: Toyokawa, Aichi, Japan
+    ja: 愛知県豊川市
+
+- label: { en: Hobbies, ja: 趣味 }
+  value:
+    en: "Mountaineering (◎ ridge traverses, snowy peaks, stream climbing / ✘ rock climbing), travel, hot springs, camping, and driving"
+    ja: 登山（◎縦走、雪山、沢登り　✘クライミング）、旅行・温泉・キャンプ・ドライブ
+
+- label: { en: Favorite movies, ja: 好きな映画 }
+  value:
+    en: "The Mummy, Forrest Gump, Gonjiam: Haunted Asylum, and Marvel (especially Spider-Man)"
+    ja: ハムナプトラ、フォレスト・ガンプ、コンジアム、マーベル（特にスパイダーマン）
+
+- label: { en: Favorite TV scene, ja: 好きなドラマのシーン }
+  value:
+    en: "Loki, Season 1: Classic Loki's final scene"
+    ja: "ロキ シーズン1: オールド・ロキの最期のシーン"
+
+- label: { en: Favorite books & manga, ja: 好きな本・マンガ }
+  value:
+    en: "The Night Is Short, Walk On Girl; the Zaregoto series; This Communication; Alice, Doko Made mo; A Silent Voice"
+    ja: 『夜は短し歩けよ乙女』、戯言シリーズ、『Thisコミュニケーション』、『ありす、宇宙までも』、『聲の形』
+
+- label: { en: Favorite sake, ja: 好きな酒 }
+  value:
+    en: The BORN series from Katoukichibee Shouten
+    ja: 加藤吉平商店 梵シリーズ
+
+- label: { en: Favorite textbook, ja: 好きな教科書 }
+  value:
+    en: "Weste & Harris, CMOS VLSI Design: A Circuits and Systems Perspective"
+    ja: ウェスト＆ハリス『CMOS VLSI 回路設計』
+
+- label: { en: Favorite character, ja: 好きなキャラ }
+  value:
+    en: PUPPET SUNSUN (ｽﾝｽﾝ)
+    ja: PUPPET SUNSUN (ｽﾝｽﾝ)

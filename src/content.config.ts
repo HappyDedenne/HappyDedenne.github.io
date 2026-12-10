@@ -35,7 +35,13 @@ const blog = defineCollection({
   }),
 });
 
-// トップページの自己紹介文（src/content/profile/en.md, ja.md）
+// トップページ「プロフィール」の項目一覧（src/data/about.yaml）
+const about = defineCollection({
+  loader: yamlList('src/data/about.yaml'),
+  schema: z.object({ order: z.number(), label: L, value: L }),
+});
+
+// 項目一覧の下に出す自由記述（src/content/profile/en.md, ja.md。本文が空なら何も出ない）
 const profile = defineCollection({
   loader: glob({ base: './src/content/profile', pattern: '*.md' }),
   schema: z.object({}),
@@ -142,6 +148,7 @@ const activities = defineCollection({
 });
 
 export const collections = {
+  about,
   blog,
   profile,
   publications,

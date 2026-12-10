@@ -17,15 +17,13 @@
   advisor:
     en: Prof. Takashi Sato (2026.04–); Assoc. Prof. Hiromitsu Awano (until 2026.03; now Professor at Nagoya University)
     ja: 佐藤高史 教授（2026年4月〜）、粟野皓光 准教授（〜2026年3月、現 名古屋大学 教授）
-  research:
-    en: LUT-based multiplication-free accelerators, SOT-MRAM-based non-volatile SRAM, and LLMs for IC layout generation
-    ja: Lookup Table による乗算不要アクセラレータ、SOT-MRAM を用いた不揮発 SRAM、LLM による IC レイアウト自動生成
+  research: SRAM based Computing-in-Memory, Lookup table based CIM
 
 - level: master
   period: "2022.04 – 2024.03"
   degree:
     en: Master of Informatics
-    ja: 修士課程 修了（修士（情報学））
+    ja: 修士（情報学）
   school:
     en: Department of Communications and Computer Engineering, Graduate School of Informatics, Kyoto University
     ja: 京都大学大学院 情報学研究科 通信情報システム専攻

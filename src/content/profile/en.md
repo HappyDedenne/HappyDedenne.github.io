@@ -1,7 +1,4 @@
 ---
-# トップページ「About」の自己紹介文（英語）。Markdown で書けます。
+# トップページ「About」の項目一覧の下に出す文章（英語）。Markdown で書けます。
+# 今は空なので何も出ません。項目一覧そのものは src/data/about.yaml で編集します。
 ---
-
-Third-year Ph.D. student in the Sato Laboratory, Graduate School of Informatics, Kyoto University.
-
-I work on energy-efficient ASIC accelerators for AI, with a focus on SRAM-based computing-in-memory and accelerators that replace multiplication with lookup tables.

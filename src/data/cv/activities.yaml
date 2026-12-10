@@ -1,4 +1,6 @@
 # 課外活動（書いた順に表示）
 - name: { en: Kyoto University Wandervogel Club, ja: 京都大学ワンダーフォーゲル部 }
-- name: { en: Kyoto University Co-op Student Committee, ja: 京都大学生協 学生委員会 }
+- name:
+    en: "Kyoto University Co-op Student Committee “Pallet”, Vice Chair (21st term)"
+    ja: 京都大学生協学生委員会 Pallet 21期 副委員長
 - name: { en: Kyoto University Open Campus Steering Committee, ja: 京都大学オープンキャンパス 運営委員 }

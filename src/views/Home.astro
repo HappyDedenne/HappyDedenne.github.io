@@ -2,11 +2,9 @@
 import { getCollection, getEntry, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Window from '../components/Window.astro';
-import PubItem from '../components/PubItem.astro';
-import PostList from '../components/PostList.astro';
 import { SITE, LINKS } from '../config';
-import { byYmDesc, getPosts } from '../lib/utils';
-import { localePath, t, useUI, ymLabel, type Lang } from '../i18n/ui';
+import { byOrder } from '../lib/utils';
+import { localePath, t, useUI, type Lang } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
@@ -14,11 +12,9 @@ interface Props {
 const { lang } = Astro.props;
 const u = useUI(lang);
 
+const facts = (await getCollection('about')).sort(byOrder);
 const bio = await getEntry('profile', lang);
-const Bio = bio ? (await render(bio)).Content : null;
-const news = (await getCollection('news')).sort(byYmDesc).slice(0, 6);
-const selected = (await getCollection('publications', ({ data }) => data.selected)).sort(byYmDesc);
-const posts = (await getPosts()).slice(0, 5);
+const Bio = bio?.body?.trim() ? (await render(bio)).Content : null;
 const links = LINKS.filter((l) => l.href);
 const initials = 'HT';
 ---
@@ -41,7 +37,17 @@ const initials = 'HT';
           {t(SITE.name, lang)}
           <span class="alt" lang={lang === 'en' ? 'ja' : 'en'}>{t(SITE.altName, lang)}</span>
         </h1>
-        <div class="bio">{Bio && <Bio />}</div>
+        <dl class="facts">
+          {
+            facts.map((f) => (
+              <div>
+                <dt>{t(f.data.label, lang)}</dt>
+                <dd>{t(f.data.value, lang)}</dd>
+              </div>
+            ))
+          }
+        </dl>
+        {Bio && <div class="bio"><Bio /></div>}
         <div class="btn-row">
           <a class="btn primary" href={localePath('/publications/', lang)}>{u('nav.publications')}</a>
           <a class="btn" href={localePath('/cv/', lang)}>{u('nav.cv')}</a>
@@ -58,40 +64,6 @@ const initials = 'HT';
     </div>
   </Window>
 
-  <div class="cols">
-    <Window title={u('home.news')}>
-      <ul class="news">
-        {
-          news.map((n) => (
-            <li>
-              <span class="mono date">{ymLabel(n.data.date, lang)}</span>
-              <span>
-                {n.data.link ? (
-                  <a href={n.data.link.startsWith('/') ? localePath(n.data.link, lang) : n.data.link}>
-                    {t(n.data.text, lang)}
-                  </a>
-                ) : (
-                  t(n.data.text, lang)
-                )}
-              </span>
-            </li>
-          ))
-        }
-      </ul>
-    </Window>
-
-    <Window title={u('home.latest')}>
-      <PostList posts={posts} lang={lang} showTags={false} empty={u('home.noPosts')} />
-      <div class="more"><a class="btn" href={localePath('/blog/', lang)}>{u('home.allPosts')}</a></div>
-    </Window>
-  </div>
-
-  <Window title={u('home.selected')}>
-    <ol class="pubs">
-      {selected.map((p, i) => <PubItem pub={p} lang={lang} label={String(i + 1)} />)}
-    </ol>
-    <div class="more"><a class="btn" href={localePath('/publications/', lang)}>{u('home.fullList')}</a></div>
-  </Window>
 </Base>
 
 <style>
@@ -153,6 +125,39 @@ const initials = 'HT';
     color: var(--muted);
     vertical-align: middle;
   }
+  .facts {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+  .facts > div {
+    display: contents;
+  }
+  .facts dt,
+  .facts dd {
+    padding: 6px 0;
+    border-bottom: 1px dashed color-mix(in srgb, var(--ink) 22%, transparent);
+  }
+  .facts > div:last-child dt,
+  .facts > div:last-child dd {
+    border-bottom: 0;
+  }
+  .facts dt {
+    padding-right: 18px;
+    padding-top: 9px;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .facts dd {
+    margin: 0;
+  }
+  .bio {
+    margin-top: 14px;
+  }
   .bio :global(p) {
     margin: 0 0 12px;
   }
@@ -163,40 +168,6 @@ const initials = 'HT';
     margin-top: 18px;
   }
 
-  .news {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-  .news li {
-    display: grid;
-    grid-template-columns: 5.6em 1fr;
-    gap: 12px;
-    padding: 8px 0;
-    border-bottom: 1px solid color-mix(in srgb, var(--ink) 18%, transparent);
-    font-size: 0.93rem;
-    line-height: 1.6;
-  }
-  .news li:last-child {
-    border-bottom: 0;
-  }
-  .date {
-    padding-top: 1px;
-    font-size: 0.78rem;
-    color: var(--muted);
-  }
-
-  .pubs {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-  .more {
-    display: flex;
-    justify-content: flex-end;
-    margin-top: 14px;
-  }
-
   @media (max-width: 760px) {
     .hero {
       grid-template-columns: 1fr;
@@ -204,6 +175,16 @@ const initials = 'HT';
     }
     .photo {
       width: 128px;
+    }
+    .facts {
+      grid-template-columns: 1fr;
+    }
+    .facts dt {
+      padding: 8px 0 0;
+      border-bottom: 0;
+    }
+    .facts dd {
+      padding-top: 0;
     }
   }
 </style>

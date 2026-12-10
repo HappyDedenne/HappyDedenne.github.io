@@ -3,7 +3,7 @@
 - title:
     en: Analog Computing-in-Memory
     ja: アナログ Compute-in-Memory
-  period: 2022–
+  period: 2022–2026
   summary:
     en: >-
       SRAM-based in-memory accelerators that perform multiply-accumulate operations inside the
@@ -31,7 +31,7 @@
 - title:
     en: Non-volatile SRAM with SOT-MRAM
     ja: SOT-MRAM を用いた不揮発 SRAM
-  period: 2025–
+  period: 2025–2026
   summary:
     en: >-
       A 5T2R non-volatile SRAM cell that combines SRAM with SOT-MRAM to cut standby power.
@@ -40,8 +40,8 @@
   keywords: [SOT-MRAM, standby power]
 
 - title:
-    en: LLMs for IC Layout Generation
-    ja: LLM による IC レイアウト自動生成
+    en: LLMs for Custom IC Layout Generation
+    ja: LLM によるカスタム IC レイアウト自動生成
   period: 2026–
   summary:
     en: >-

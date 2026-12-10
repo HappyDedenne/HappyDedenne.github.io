@@ -1,11 +1,10 @@
 # グループごとに書いた順で表示されます
 # 項目にカンマを含めるときは1行ずつ（- item）書く。ツール名などは英語のままでOK。
-- group: { en: Tape-out, ja: テープアウト }
+- group: { en: Process Technologies, ja: 使用プロセス }
   items:
-    - en: Full-custom tape-out from scratch (TSMC 22nm ULL, PSMC 150nm)
-      ja: フルスクラッチでのフルカスタム設計・テープアウト（TSMC 22nm ULL、PSMC 150nm）
-    - en: Simulation-level design (TSMC 7nm)
-      ja: シミュレーションまでの設計（TSMC 7nm）
+    - TSMC 22nm
+    - PSMC 150nm
+    - TSMC 7nm (Sim. only)
 
 - group: { en: Analog / Custom IC Design, ja: アナログ・カスタム IC 設計 }
   items:

@@ -93,7 +93,7 @@ export const ui = {
     'cv.kind.mentor': 'Mentor',
 
     'blog.title': 'Blog',
-    'blog.lead': 'Technical notes on circuit design, computing-in-memory, EDA tools, and research life.',
+    'blog.lead': 'A place where I might publish something.',
     'blog.posts': (n: number) => (n === 1 ? '1 post' : `${n} posts`),
     'blog.empty': 'No posts yet — the first one is on its way.',
     'blog.all': 'All posts',
@@ -162,7 +162,7 @@ export const ui = {
     'cv.kind.mentor': 'メンター',
 
     'blog.title': 'ブログ',
-    'blog.lead': '回路設計、Compute-in-Memory、EDA ツール、研究生活などについての技術メモです。',
+    'blog.lead': 'なんか公開するかもしれない場所',
     'blog.posts': (n: number) => `${n} 件`,
     'blog.empty': 'まだ記事はありません。',
     'blog.all': '記事一覧',

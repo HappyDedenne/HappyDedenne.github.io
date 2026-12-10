@@ -137,6 +137,7 @@ const description = lang === 'ja' ? `${name}の経歴。` : `Curriculum vitae of
               </span>
               <strong>{t(e.data.org, lang)}</strong>
               <span>{t(e.data.title, lang)}</span>
+              {e.data.note && <span class="muted">{t(e.data.note, lang)}</span>}
             </li>
           ))
         }
@@ -284,10 +285,14 @@ const description = lang === 'ja' ? `${name}の経歴。` : `Curriculum vitae of
     list-style: none;
   }
   .interests li {
-    display: flex;
+    display: grid;
+    grid-template-columns: 6.4em 1fr;
     align-items: baseline;
     gap: 12px;
     font-size: 0.95rem;
+  }
+  .interests .period {
+    white-space: nowrap;
   }
 
   /* 狭いボックス用: 期間を上に、内容を下に */

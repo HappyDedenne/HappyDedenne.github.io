@@ -2,7 +2,7 @@
 # type: journal（論文誌） / international（国際会議） / domestic（国内発表）
 # date: "YYYY" または "YYYY.MM"（引用符で囲む）
 # 任意項目: details, doi, url（IEEE Xplore など）, arxiv, pdf, presentation (oral / poster / oral+poster), note, award（複数なら [ ... ]）, lang (en / ja), selected
-# selected: true にしたものはトップページの「主な研究業績」に出ます。
+# selected: true は以前トップページの「主な研究業績」に使っていた印です（今はトップに出していません）。
 # 英語ページと日本語ページで表記を変えたい項目は { en: ..., ja: ... } と書きます（例: venue, note, award, authors）。
 # タイトルは原文のまま（英語論文は英語、国内発表は日本語）表示します。
 # 並び順はページ側で date の新しい順に自動ソートされます。
@@ -50,6 +50,15 @@
   selected: true
 
 # ---- Domestic (non-refereed, in Japanese) -------------------------------
+- type: domestic
+  lang: ja
+  authors: { en: [H. Tagata, K. Matsuoka, T. Sato, H. Awano], ja: [田形寛斗, 松岡航太郎, 佐藤高史, 粟野皓光] }
+  title: 検証ループに基づく汎用LLMエージェントによるSkywater 130nmカスタムレイアウト生成
+  venue: { en: Design Gaia 2026, ja: デザインガイア2026 }
+  date: "2026.12"
+  presentation: oral+poster
+  award: { en: Outstanding Poster Award, ja: 優秀ポスター賞 }
+
 - type: domestic
   lang: ja
   authors: { en: [H. Tagata, T. Sato, H. Awano], ja: [田形寛斗, 佐藤高史, 粟野皓光] }
