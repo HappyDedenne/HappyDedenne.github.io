@@ -57,7 +57,9 @@
   venue: { en: Design Gaia 2026, ja: デザインガイア2026 }
   date: "2026.12"
   presentation: oral+poster
-  award: { en: Outstanding Poster Award, ja: 優秀ポスター賞 }
+  award:
+    - { en: VLD Excellent Technical Report Award, ja: VLD研究会 優秀技術報告賞 }
+    - { en: Outstanding Poster Award, ja: 優秀ポスター賞 }
 
 - type: domestic
   lang: ja
