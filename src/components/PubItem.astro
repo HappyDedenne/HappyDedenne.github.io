@@ -40,7 +40,7 @@ const presentation = d.presentation ? u(`pub.${d.presentation}`) : undefined;
       <span class="venue-name">{venue}</span>{details && <>, {details}</>}, {ymLabel(d.date, lang)}.
     </p>
     <div class="tags">
-      {awards.map((a) => <span class="tag hl">★ {a}</span>)}
+      {awards.map((a) => <span class="tag hl award"><span>★</span><span>{a}</span></span>)}
       {
         d.doi && !d.url && (
           <a class="tag" href={`https://doi.org/${d.doi}`} rel="noopener">
@@ -79,7 +79,7 @@ const presentation = d.presentation ? u(`pub.${d.presentation}`) : undefined;
 <style>
   .pub {
     display: grid;
-    grid-template-columns: 3.2em 1fr;
+    grid-template-columns: 3.2em minmax(0, 1fr);
     gap: 12px;
     padding: 14px 0;
     border-bottom: 1px solid color-mix(in srgb, var(--ink) 18%, transparent);
@@ -128,5 +128,16 @@ const presentation = d.presentation ? u(`pub.${d.presentation}`) : undefined;
   }
   .tags {
     margin-top: 8px;
+  }
+  /* 2行に折り返しても、★の右で字下げがそろうようにする */
+  .award {
+    display: inline-flex;
+    gap: 0.6em;
+  }
+  @media (max-width: 560px) {
+    .pub {
+      grid-template-columns: 2.3em minmax(0, 1fr);
+      gap: 10px;
+    }
   }
 </style>

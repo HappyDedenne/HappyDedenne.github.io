@@ -355,6 +355,14 @@ a.tag:hover {
   gap: 6px;
 }
 
+/* 長い賞名などは、枠からはみ出さずにタグの中で折り返す */
+.tags > .tag {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
 /* ---- Section heading inside windows -------------------------------------- */
 
 .sec-head {

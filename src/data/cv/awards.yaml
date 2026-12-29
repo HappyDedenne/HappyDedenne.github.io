@@ -2,6 +2,13 @@
 # 新しい順に書く。{ en: ..., ja: ... } で英語・日本語を書き分けます。
 
 - date: "2026.12"
+  title: { en: The 23rd IEEE Kansai Section Student Paper Award, ja: 第23回 IEEE関西支部 学生研究奨励賞 }
+  org: { en: IEEE Kansai Section, ja: IEEE関西支部 }
+  work:
+    en: "“Lookup Table-based Multiplication-free All-digital DNN Accelerator Featuring Self-Synchronous Pipeline Accumulation” (DAC 2025)"
+    ja: "“Lookup Table-based Multiplication-free All-digital DNN Accelerator Featuring Self-Synchronous Pipeline Accumulation”（DAC 2025）"
+
+- date: "2026.12"
   title: { en: VLD Excellent Technical Report Award, ja: VLD研究会 優秀技術報告賞 }
   org:
     en: IEICE Technical Committee on VLSI Design Technologies (VLD)
