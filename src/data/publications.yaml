@@ -10,6 +10,16 @@
 # ---- Journal -----------------------------------------------------------
 - type: journal
   authors: [H. Tagata, T. Sato, H. Awano]
+  title: "SA-LUT: A 22-nm 190-TOPS/W Self-Synchronous All-Digital 8-bit DNN Accelerator for LUT-Based Multiplication-Free Inference"
+  venue: IEEE Open Journal of the Solid-State Circuits Society (OJ-SSCS)
+  date: "2026.12"
+  doi: 10.1109/OJSSCS.2026.3768979
+  url: https://ieeexplore.ieee.org/document/11868513
+  note: Early Access
+  selected: true
+
+- type: journal
+  authors: [H. Tagata, T. Sato, H. Awano]
   title: "Leak-CIM: A PVT-Robust and Energy-Efficient SRAM Computing-in-Memory Macro Exploiting Transistor Leakage"
   venue: IEEE Transactions on Very Large Scale Integration (VLSI) Systems (TVLSI)
   details: vol. 34, no. 11, pp. 3503–3516
